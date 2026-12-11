@@ -1,6 +1,6 @@
 +++
 title = "Do-it-yourself Fahrrad-Kofferraum auf Rädern"
-date = 2026-11-09
+date = 2026-12-09
 description = "Selbstbauanleitung für einen Fahrrad-Lastenanhänger auf Basis des Carry Freedom Y-Frames."
 +++
 
@@ -67,7 +67,7 @@ Nun wird die Sperrholzplatte auf die Unterseite der Box geklebt:
 
 Die Sperrholzplatte sorgt dafür, dass die Fixierungsfüße nicht mehr nach unten durch die Aussparungen der Bodenplatte des Anhängers ragen und wir sie mit Flachverbindern einfach befestigen können.
 
-Da die Flachverbinder kein Loch in der Mitte haben, sägen wir mit einer Metallsäge ein Loch ab, entgraten die Kanten und bohren das mittlere Loch auf 6mm auf. Die Moosgummistreifen versehen wir in der Mitte mit einem Loch für die Schraube, so dass wir vier mal jeweils zueinander passende Flachverbinder und Moosgummistreifen erhalten:
+Da die Flachverbinder kein Loch in der Mitte haben, sägen wir mit einer Metallsäge ein Loch ab, entgraten die Kanten und bohren das mittlere Loch auf 6mm auf. Die Moosgummistreifen versehen wir in der Mitte mit einem Loch für die Schraube, so dass wir vier mal jeweils zueinander passende Flachverbinder und Moosgummistreifen erhalten, hier mit nur noch drei Löchern:
 
 ![Flachverbinder samt Moosgummistreifen](flat-mending-plates.jpg)
 

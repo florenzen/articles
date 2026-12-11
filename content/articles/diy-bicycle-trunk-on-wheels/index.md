@@ -1,6 +1,6 @@
 +++
 title = "A do-it-yourself bicycle trunk on wheels"
-date = 2026-11-09
+date = 2026-12-09
 description = "Build instructions for a bicycle cargo trailer based on the Carry Freedom Y-Frame."
 +++
 
@@ -67,7 +67,7 @@ Stick the plywood board to the underside of the box:
 
 The plywood board makes sure that the fitting feet do not poke down through the cut-outs in the trailer's base plate, such that we can simply fasten them with the flat mending plates.
 
-As the mending plates have no hole in the middle, we saw one hole off with a hacksaw, deburr the edges and drill out the middle hole to 6mm. We punch a hole for the screw in the middle of each foam rubber strip, which leaves us with four matching pairs of mending plates and foam rubber strips:
+As the mending plates have no hole in the middle, we saw one hole off with a hacksaw, deburr the edges and drill out the middle hole to 6mm. We punch a hole for the screw in the middle of each foam rubber strip, which leaves us with four matching pairs of mending plates and foam rubber strips, here with only three holes left:
 
 ![Mending plates with foam rubber strips](flat-mending-plates.jpg)
 
