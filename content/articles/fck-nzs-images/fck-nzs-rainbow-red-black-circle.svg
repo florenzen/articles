@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50mm"
+   height="50mm"
+   viewBox="0 0 50 50"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="fck-nzs-rainbow-red-black-circle.svg"
+   inkscape:export-filename="fck-nzs-rainbow-red-black-circle-320.jpg"
+   inkscape:export-xdpi="162.56"
+   inkscape:export-ydpi="162.56"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.7832085"
+     inkscape:cx="86.361185"
+     inkscape:cy="102.06322"
+     inkscape:window-width="1512"
+     inkscape:window-height="831"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g10"
+     showgrid="false" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient4"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#e40303;stop-opacity:1;"
+         offset="0"
+         id="stop4" />
+      <stop
+         style="stop-color:#ff8c00;stop-opacity:1;"
+         offset="0.2"
+         id="stop7" />
+      <stop
+         style="stop-color:#ffed00;stop-opacity:1;"
+         offset="0.4375"
+         id="stop8" />
+      <stop
+         style="stop-color:#008026;stop-opacity:1;"
+         offset="0.60000002"
+         id="stop9" />
+      <stop
+         style="stop-color:#004dff;stop-opacity:1;"
+         offset="0.80000001"
+         id="stop10" />
+      <stop
+         style="stop-color:#750787;stop-opacity:1;"
+         offset="1"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4"
+       id="linearGradient5"
+       x1="50.181164"
+       y1="83.739449"
+       x2="164.53017"
+       y2="83.739449"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.0909091,-2.3556645,-0.63768881)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4"
+       id="linearGradient10"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,1.0909091,-2.3556637,114.13725)"
+       x1="50.181164"
+       y1="83.739449"
+       x2="164.53017"
+       y2="83.739449" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="path4"
+       style="fill:#1a1a1a;stroke:none;stroke-width:0.13979"
+       d="M 50.061605,25 A 25.061605,25.061605 0 0 1 25,50.061605 25.061605,25.061605 0 0 1 -0.06160545,25 25.061605,25.061605 0 0 1 25,-0.06160545 25.061605,25.061605 0 0 1 50.061605,25 Z" />
+    <g
+       id="g10"
+       transform="matrix(0.25644388,0,0,0.25644388,-1.9266074,-12.979825)">
+      <path
+         style="font-weight:bold;font-size:55.2641px;font-family:'Gill Sans';-inkscape-font-specification:'Gill Sans Bold';fill:#ff001e;fill-opacity:1;stroke-width:0.463977"
+         d="M 74.467827,127.94288 H 58.986346 v 15.17205 H 47.731983 v -37.4839 h 26.735844 v 7.51841 H 58.986346 v 7.24797 h 15.481481 z m 40.978813,12.35941 q -2.31549,1.21701 -4.73868,1.94721 -2.42319,0.73021 -4.90023,1.0277 -2.45011,0.32454 -5.08869,0.32454 -4.873307,0 -8.750409,-1.35224 -3.850177,-1.35223 -6.704154,-3.97556 -2.827053,-2.65038 -4.254041,-6.16618 -1.400065,-3.54286 -1.400065,-7.76182 0,-4.841 1.669308,-8.46498 1.669307,-3.65103 4.657906,-6.05801 3.015524,-2.40697 6.838776,-3.54285 3.850177,-1.16292 8.104219,-1.16292 6.35414,0 14.40451,2.83969 v 9.95244 q -2.7732,-1.73086 -5.49256,-2.86674 -2.69243,-1.16292 -6.35414,-1.16292 -3.25784,0 -6.084895,1.29814 -2.827054,1.29815 -4.55021,3.70512 -1.723156,2.40698 -1.723156,5.62529 0,2.83969 1.507762,5.21962 1.507761,2.35289 4.173268,3.75921 2.692432,1.37928 6.057971,1.37928 2.71936,0 5.14255,-0.64907 2.42319,-0.67612 4.06557,-1.48746 1.6693,-0.81134 3.41939,-1.92017 z m 46.82138,2.81264 h -13.73141 l -14.26988,-17.55198 v 17.55198 h -11.25436 v -37.4839 h 11.25436 v 16.76769 l 13.51601,-16.76769 h 12.22364 l -13.89295,17.55199 z"
+         id="text3"
+         aria-label="FCK" />
+      <path
+         d="M 87.679746,190.59978 H 77.80521 L 58.719749,169.71952 v 20.88026 H 47.730346 v -37.4871 h 9.847992 l 19.032372,20.77207 v -20.77207 h 11.069036 z m 43.002004,0 H 93.333715 L 112.36609,162.06523 H 94.899838 v -8.95255 h 35.781912 l -18.97927,28.5075 h 18.97927 z m 31.5879,-10.89993 q 0,3.5161 -1.77847,6.08556 -1.75194,2.56946 -4.91073,3.94886 -3.15879,1.35235 -7.24664,1.35235 -1.1414,0 -2.81371,-0.16228 -1.64575,-0.13524 -4.40638,-0.81142 -2.73408,-0.67617 -5.70705,-2.00147 v -9.19597 q 2.78716,1.75805 5.46815,2.92108 2.70754,1.16301 5.7867,1.16301 2.84025,0 3.66313,-0.94664 0.84942,-0.97369 0.84942,-1.81215 0,-1.51462 -1.4334,-2.5424 -1.4334,-1.05484 -4.16748,-2.16377 -3.02606,-1.29825 -5.30888,-2.81288 -2.28283,-1.54168 -3.74277,-3.84067 -1.43341,-2.29899 -1.43341,-5.43644 0,-3.02926 1.45995,-5.46349 1.45994,-2.46127 4.45946,-3.9218 2.99954,-1.46054 7.32627,-1.46054 3.07916,0 5.68052,0.62208 2.6279,0.59503 4.32674,1.35234 1.69885,0.75732 2.33592,1.19007 v 8.79026 q -2.25628,-1.64986 -5.04345,-2.94811 -2.76062,-1.29826 -5.91941,-1.29826 -2.07047,0 -2.99952,0.81141 -0.92906,0.81141 -0.92906,2.00147 0,1.10893 0.92906,1.92034 0.92905,0.81141 3.31805,1.97443 4.24712,2.02853 6.79538,3.65134 2.54827,1.62282 3.98167,3.75953 1.45994,2.10966 1.45994,5.27416 z"
+         id="text4"
+         style="font-weight:bold;font-size:54.8752px;font-family:'Gill Sans';-inkscape-font-specification:'Gill Sans Bold';fill:#ff001e;fill-opacity:1;stroke-width:0.460711"
+         aria-label="NZS" />
+      <path
+         id="rect4"
+         style="fill:url(#linearGradient5);stroke-width:0.441589"
+         d="m 47.8255,84.714432 h 114.349 v 12 H 47.8255 Z" />
+      <path
+         id="rect4-0"
+         style="fill:url(#linearGradient10);stroke-width:0.441589"
+         inkscape:transform-center-x="-9.7124832"
+         inkscape:transform-center-y="-129.0017"
+         d="m 47.8255,199.48936 h 114.349 v 12 H 47.8255 Z" />
+    </g>
+  </g>
+  <metadata
+     id="metadata1">
+    <rdf:RDF>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+      <cc:Work
+         rdf:about="">
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Florian Lorenzen</dc:title>
+          </cc:Agent>
+        </dc:creator>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

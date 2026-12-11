@@ -106,3 +106,5 @@ repos:
         entry: python3 scripts/image-metadata.py check
         language: system
         files: (?i)^content/.*\.(jpe?g|png|webp|gif|tiff?|svg)$
+        # These images are published under different copyright and licence terms.
+        exclude: ^content/articles/fck-nzs-images/
