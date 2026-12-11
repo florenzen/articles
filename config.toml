@@ -39,6 +39,7 @@ previous_image = "Previous image"
 next_image = "Next image"
 close = "Close"
 privacy = "Privacy"
+licensed_under = "Licensed under"
 
 [languages.de]
 title = "Artikel"
@@ -65,6 +66,7 @@ previous_image = "Vorheriges Bild"
 next_image = "Nächstes Bild"
 close = "Schließen"
 privacy = "Datenschutz"
+licensed_under = "Lizenziert als"
 
 [extra]
 author = "Florian Lorenzen"

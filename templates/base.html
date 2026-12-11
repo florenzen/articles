@@ -101,7 +101,7 @@
       {% endblock content %}
     </main>
     <footer class="site-footer">
-      © {{ now() | date(format="%Y") }} {{ config.extra.author }} - Licensed under <a href="{{ config.extra.license_url }}">{{ config.extra.license }}</a> - <a href="{{ get_url(path='@/privacy.md', lang=lang) }}">{{ trans(key='privacy', lang=lang) }}</a>
+      © {{ now() | date(format="%Y") }} {{ config.extra.author }} - {{ trans(key='licensed_under', lang=lang) }} <a href="{{ config.extra.license_url }}">{{ config.extra.license }}</a> - <a href="{{ get_url(path='@/privacy.md', lang=lang) }}">{{ trans(key='privacy', lang=lang) }}</a>
       <div class="social">
         <a class="icon icon-mastodon"
            href="https://mastodon.social/@florian_lorenzen"
